@@ -1,0 +1,12 @@
+// ─── Register Page ──────────────────────────────────────────────────
+
+import type { Metadata } from "next";
+import { RegisterForm } from "@/components/auth/register-form";
+
+export const metadata: Metadata = {
+  title: "Crear Familia",
+};
+
+export default function RegisterPage() {
+  return <RegisterForm />;
+}

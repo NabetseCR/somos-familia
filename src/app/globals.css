@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+/* ─── Somos Familia Design Tokens ─────────────────────────────────── */
+@theme {
+  /* Typography */
+  --font-inter: "Inter", sans-serif;
+  --font-playfair: "Playfair Display", serif;
+  --font-lora: "Lora", serif;
+
+  /* Brand Colors — Warm, trustworthy, familial */
+  --color-primary: #2B5C8F;
+  --color-primary-light: #4A7BB7;
+  --color-primary-dark: #1A3D6D;
+
+  --color-accent: #D4842B;
+  --color-accent-light: #F0B06B;
+  --color-accent-dark: #A85F10;
+
+  --color-warm-bg: #FBF9F6;
+  --color-warm-white: #FFFDFA;
+  --color-cream: #FFF8F0;
+
+  /* Neutral */
+  --color-soft-black: #1A1A1A;
+  --color-soft-gray: #6B6B6B;
+  --color-soft-gray-light: #A0A0A0;
+
+  /* Semantic */
+  --color-danger: #DC2626;
+  --color-success: #16A34A;
+  --color-warning: #F59E0B;
+  --color-info: #3B82F6;
+}
+
+/* ─── Base Styles ────────────────────────────────────────────────── */
+body {
+  font-family: var(--font-inter), system-ui, sans-serif;
+  color: var(--color-soft-black);
+  background-color: var(--color-warm-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-playfair), "Times New Roman", serif;
+}
+
+/* ─── Mobile Safe Area ───────────────────────────────────────────── */
+@supports (padding-bottom: env(safe-area-inset-bottom)) {
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
